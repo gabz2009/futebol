@@ -92,6 +92,8 @@ Desde 30 de outubro de 2026, o modelo está fechado e cada previsão oficial é 
 
 As previsões dos jogos já jogados antes dessa data também existem, mas foram feitas com o modelo já treinado. Contam como avaliação, não como previsões oficiais.
 
+As jornadas 13 e 14 foram reconstruídas depois dos jogos, porque o pipeline falhou nessas semanas. Foram calculadas só com os dados anteriores a cada jornada, mas não têm o commit a provar que foram feitas antes dos jogos.
+
 ## 8. Simulação da época
 
 Para cada jogo por jogar, o modelo dá as probabilidades de casa, empate e fora. A simulação sorteia cada jogo com essas probabilidades, soma os pontos à classificação atual e repete isto **10 000 vezes**. Daqui saem:
